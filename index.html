@@ -1,0 +1,356 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sanjana Rathod | Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #fcfaff;
+    color: #302344;
+    line-height: 1.6;
+}
+
+header {
+    background: #ffffff;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 12px #ddd3ed;
+}
+
+.logo {
+    color: #7045a5;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+nav a {
+    text-decoration: none;
+    color: #49345f;
+    margin-left: 25px;
+    font-weight: 600;
+}
+
+nav a:hover {
+    color: #a477d1;
+}
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 50px 20px;
+    background: linear-gradient(135deg, #eee3ff, #ffffff, #e7d8fa);
+}
+
+.hero h1 {
+    font-size: clamp(38px, 7vw, 65px);
+    color: #42265f;
+    margin-bottom: 15px;
+}
+
+.hero h1 span {
+    color: #9160c5;
+}
+
+.hero p {
+    max-width: 650px;
+    font-size: 19px;
+    color: #665675;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 13px 28px;
+    background: #7950ad;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    transition: 0.3s;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: #513174;
+    transform: translateY(-4px);
+}
+
+section {
+    padding: 75px 8%;
+}
+
+.section-title {
+    text-align: center;
+    color: #513174;
+    font-size: 35px;
+    margin-bottom: 35px;
+}
+
+.about {
+    max-width: 850px;
+    margin: auto;
+    text-align: center;
+    font-size: 18px;
+    color: #665675;
+}
+
+.projects {
+    background: #f3edfc;
+}
+
+.project-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 25px;
+}
+
+.project-card {
+    background: white;
+    padding: 28px;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px #ded2ef;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+}
+
+.project-card h3 {
+    color: #7045a5;
+    margin-bottom: 12px;
+}
+
+.project-card p {
+    color: #6e6379;
+    margin-bottom: 20px;
+}
+
+.project-card a {
+    display: inline-block;
+    background: #7950ad;
+    color: white;
+    padding: 9px 17px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.project-card a:hover {
+    background: #513174;
+}
+
+.skills-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.skill {
+    background: #eee3ff;
+    color: #57357e;
+    padding: 13px 24px;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.skill:hover {
+    background: #7950ad;
+    color: white;
+    transform: scale(1.05);
+}
+
+.goal {
+    margin-top: 35px;
+    text-align: center;
+    color: #665675;
+    font-size: 17px;
+}
+
+.contact {
+    background: #f3edfc;
+    text-align: center;
+}
+
+.contact p {
+    color: #665675;
+    margin-bottom: 25px;
+    font-size: 18px;
+}
+
+footer {
+    text-align: center;
+    padding: 22px;
+    background: #39234f;
+    color: white;
+}
+
+@media (max-width: 650px) {
+    header {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0 5px;
+        font-size: 14px;
+    }
+
+    section {
+        padding: 55px 6%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Sanjana.</div>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Hello, I'm <span>Sanjana Rathod</span></h1>
+    <p>
+        A Third-Semester B.Tech Computer Science and Engineering
+        student passionate about programming, technology,
+        software development and problem-solving.
+    </p>
+    <a href="#projects" class="btn">Explore My Projects</a>
+</section>
+
+<section id="about">
+    <h2 class="section-title">About Me</h2>
+    <div class="about">
+        <p>
+            I am Sanjana Rathod, a third-semester B.Tech student
+            in Computer Science and Engineering. I am interested
+            in programming, software development, artificial
+            intelligence, technology and problem-solving.
+        </p>
+        <br>
+        <p>
+            I enjoy learning new concepts and exploring new
+            technologies. I continuously work on improving my
+            technical knowledge and programming abilities.
+        </p>
+    </div>
+</section>
+
+<section class="projects" id="projects">
+    <h2 class="section-title">My Projects</h2>
+
+    <div class="project-container">
+
+        <div class="project-card">
+            <h3>Hello World Project</h3>
+            <p>
+                Configured Visual Studio Code and MinGW-w64
+                and successfully created and executed my
+                first C and C++ programs.
+            </p>
+            <a href="https://github.com/sanjanarathod01102007-prog/hello-world"
+               target="_blank">View on GitHub ↗</a>
+        </div>
+
+        <div class="project-card">
+            <h3>LeetCode Solutions</h3>
+            <p>
+                Solved programming problems involving arrays,
+                strings, stacks and basic algorithms.
+                Documented solutions and complexity.
+            </p>
+            <a href="https://github.com/sanjanarathod01102007-prog/leetcode-solutions"
+               target="_blank">View on GitHub ↗</a>
+        </div>
+
+        <div class="project-card">
+            <h3>Git and GitHub</h3>
+            <p>
+                Learned repository management, cloning,
+                version control, GitLens and collaborative
+                development using Live Share.
+            </p>
+            <a href="https://github.com/sanjanarathod01102007-prog"
+               target="_blank">View GitHub Profile ↗</a>
+        </div>
+
+    </div>
+</section>
+
+<section id="skills">
+    <h2 class="section-title">My Skills</h2>
+
+    <div class="skills-container">
+        <div class="skill">C</div>
+        <div class="skill">C++</div>
+        <div class="skill">Basic Python</div>
+        <div class="skill">Git</div>
+        <div class="skill">GitHub</div>
+        <div class="skill">Visual Studio Code</div>
+        <div class="skill">Problem-solving</div>
+        <div class="skill">Basic Data Structures and Algorithms</div>
+    </div>
+
+    <div class="goal">
+        <h3>My Goal</h3>
+        <p>
+            My goal is to become a skilled software developer,
+            improve my programming skills and build useful
+            real-world projects.
+        </p>
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <h2 class="section-title">Contact Me</h2>
+    <p>
+        Thank you for visiting my portfolio!
+        Explore my work and connect with me on GitHub.
+    </p>
+    <a href="https://github.com/sanjanarathod01102007-prog"
+       target="_blank" class="btn">
+       Visit My GitHub
+    </a>
+</section>
+
+<footer>
+    <p>© 2026 Sanjana Rathod | Personal Portfolio</p>
+</footer>
+
+</body>
+</html>
